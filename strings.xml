@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Smart Auto Clicker</string>
+    <string name="accessibility_service_label">Smart Auto Clicker Service</string>
+    <string name="accessibility_service_description">Allows Smart Auto Clicker to capture screen frames for image/text detection and perform tap gestures.</string>
+</resources>
